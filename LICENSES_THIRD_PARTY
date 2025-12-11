@@ -1,0 +1,28 @@
+In order to use IBMDPDesigns.jl, it is necessary to download and install several third-party Julia packages, which may be distributed under various licenses. For the most recent list of these packages, refer to `Project.toml` and consult the license terms of the individual packages.
+
+You must agree to the terms of these licenses, in addition to the IBMDPDesigns.jl source code license, in order to use this software.
+
+--------------------------------------------------
+Third party software listed by License type
+--------------------------------------------------
+
+MIT License (or adaptations) (https://www.opensource.org/licenses/MIT)
+  * The Julia Language - https://github.com/JuliaLang/julia/blob/master/LICENSE.md
+  * Colors.jl (Julia package) - https://github.com/JuliaGraphics/Colors.jl/blob/master/LICENSE.md
+  * CSV.jl (Julia package) - https://github.com/JuliaData/CSV.jl/blob/main/LICENSE.md
+  * Combinatorics.jl (Julia package) - https://github.com/JuliaMath/Combinatorics.jl/blob/master/LICENSE.md
+  * DataFrames.jl (Julia package) - https://github.com/JuliaData/DataFrames.jl/blob/main/LICENSE.md
+  * Dates.jl (Julia package) - https://github.com/JuliaLang/julia/blob/master/LICENSE.md
+  * Distances.jl (Julia package) - https://github.com/JuliaStats/Distances.jl/blob/master/LICENSE.md
+  * Distributions.jl (Julia package) - https://github.com/JuliaStats/Distributions.jl/blob/master/LICENSE.md
+  * LinearAlgebra.jl (Julia package) - https://github.com/JuliaLang/LinearAlgebra.jl/blob/master/LICENSE.md
+  * MCTS.jl (Julia package) - https://github.com/JuliaPOMDP/MCTS.jl/blob/master/LICENSE.md
+  * POMDPTools.jl (Julia package) - https://github.com/JuliaPOMDP/POMDPs.jl/blob/master/lib/POMDPTools/LICENSE
+  * POMDPs.jl (Julia package) - https://github.com/JuliaPOMDP/POMDPs.jl/blob/master/LICENSE.md
+  * PlotUtils.jl (Julia package) - https://github.com/JuliaPlots/PlotUtils.jl/blob/master/LICENSE.md
+  * Plots.jl (Julia package) - https://github.com/JuliaPlots/Plots.jl/blob/v2/LICENSE.md
+  * PrettyTables.jl (Julia package) - https://github.com/ronisbr/PrettyTables.jl/blob/master/LICENSE.txt
+  * Random.jl (Julia package) - https://github.com/JuliaLang/julia/blob/master/LICENSE.md
+  * ScientificTypes.jl (Julia package) - https://github.com/JuliaAI/ScientificTypes.jl/blob/dev/LICENCE.md
+  * Statistics.jl (Julia package) - https://github.com/JuliaStats/Statistics.jl/blob/master/LICENSE.md
+  * StatsBase.jl (Julia package) - https://github.com/JuliaStats/StatsBase.jl/blob/master/LICENSE.md

@@ -1,0 +1,16 @@
+# Generated benchmark results
+results/
+
+# Temporary files
+*.tmp
+*.log
+
+# Plots and images (will be regenerated)
+*.png
+*.jpg
+*.gif
+
+# Backup files
+*~
+*.bak
+*.orig 
